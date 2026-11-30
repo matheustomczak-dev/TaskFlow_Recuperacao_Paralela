@@ -44,3 +44,5 @@ require 'includes/header.php'; ?><div class="head">
     <h2>Central de chamados</h2>
     <p>Reproduza a falha, investigue o código, corrija e registre os testes no fechamento.</p><a class="btn gray" href="chamados/index.php">Consultar chamados</a>
 </section><?php require 'includes/footer.php'; ?>
+
+##teste
